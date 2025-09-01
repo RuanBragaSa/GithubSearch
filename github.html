@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil no Github</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Buscar Perfil no GitHub</h1>
+
+    <div class="form-busca">
+      <input id="campo-digitar" type="text" placeholder="Digite aqui.">
+      <button id="pesquisar-btn">🔍 Buscar</button>
+    </div>
+
+    <div class="perfil">
+      <img id="foto-perfil" src="" alt="Foto de Perfil">
+      <h2 id="nomeuser"></h2>
+      <p><strong>Usuário:</strong> <span id="user"></span></p>
+      <p><strong>Repositórios púplicos:</strong> <span id="repositorio"></span></p>
+      <p><strong>Seguidores:</strong> <span id="follower"></span></p>
+      <p><strong>Seguindo:</strong> <span id="followings"></span></p>
+      <a id="ir-para-github" href="" target="_blank">Ver no GitHub</a>
+    </div>
+    <div class="naoachou">
+      <p id="nao-encontrado">Usuário não encontrado.</p>
+    </div>
+  </div>
+
+  <script src="gitgithub.js"></script>
+</body>
+</html>
